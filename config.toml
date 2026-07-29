@@ -1,0 +1,18 @@
+baseURL = "https://tenderzb.github.io/boke/"
+languageCode = "zh-cn"
+title = "Tenderstar 的博客"
+theme = "anubis"
+publishDir = "docs"
+
+[params]
+  author = "Tenderstar"
+
+[menu]
+  [[menu.main]]
+    name = "首页"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    name = "归档"
+    url = "/posts/"
+    weight = 2
